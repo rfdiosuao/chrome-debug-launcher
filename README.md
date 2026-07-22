@@ -1,3 +1,5 @@
+<p align="center"><strong>简体中文</strong> · <a href="README.en.md">English</a></p>
+
 # 🚀 Chrome Debug Launcher
 
 用 Playwright 启动 Chrome Debug 模式，解决 `chrome_crashpad_handler --database is required` 报错问题。
